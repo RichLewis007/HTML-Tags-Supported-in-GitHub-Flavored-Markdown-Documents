@@ -28,4 +28,4 @@ extra:
       link: https://creativecommons.org/licenses/by/4.0/
     copyright: "© 2025 RichLewis007"
 nav:
-  - Home: README.md
+  - Home: ../README.md
