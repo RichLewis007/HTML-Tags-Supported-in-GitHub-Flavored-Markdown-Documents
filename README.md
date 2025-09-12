@@ -1,4 +1,4 @@
-# HTML Tags Supported in GitHub Flavored Markdown (GFM) Documents on GitHub
+# HTML Tags Supported in Markdown Documents on GitHub
 <b>What Works (with Examples)</b>
 
 A **definitive reference** for using HTML inside **GitHub Flavored Markdown (GFM) documents on GitHub**.  
