@@ -4,6 +4,15 @@ site_url: https://html-tags-in-markdown.richlewis007.com
 repo_url: https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
 repo_name: RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
 
+docs_dir: .
+
+exclude_docs: |
+  SECURITY.md
+  CONTRIBUTING.md
+  CODE_OF_CONDUCT.md
+  CHANGELOG.md
+  LICENSE
+
 theme:
   name: material
   logo: docs/assets/logo.svg
@@ -28,4 +37,4 @@ extra:
       link: https://creativecommons.org/licenses/by/4.0/
     copyright: "© 2025 RichLewis007"
 nav:
-  - Home: ../README.md
+  - Home: README.md
