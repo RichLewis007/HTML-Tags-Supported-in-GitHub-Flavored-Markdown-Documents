@@ -1,44 +1,8 @@
-# HTML Tags Supported in GitHub Flavored Markdown (GFM) Documents on GitHub
+# HTML Tags Supported in Markdown Documents on GitHub
 <b>What Works (with Examples)</b>
-
-![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)
-
-![CI](https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents Public/actions/workflows/lint-and-check.yml/badge.svg)
-
-![Docs](https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents Public/actions/workflows/deploy-pages.yml/badge.svg)
-
-![Release Drafter](https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents Public/actions/workflows/release-drafter.yml/badge.svg)
-
-![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)
 
 A **definitive reference** for using HTML inside **GitHub Flavored Markdown (GFM) documents on GitHub**.  
 Includes **allowed tags**, **examples**, **best practices**, and **reliable references**.
-
----
-
-## 🛡 Project Shields
-
-| Badge | Meaning |
-|-------|---------|
-| ![CI](https://github.com/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public/actions/workflows/lint-and-check.yml/badge.svg) | Continuous Integration: Markdown lint + link checks run automatically |
-| ![Docs](https://github.com/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public/actions/workflows/deploy-pages.yml/badge.svg) | Docs auto-deploy to GitHub Pages via MkDocs |
-| ![Release Drafter](https://github.com/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public/actions/workflows/release-drafter.yml/badge.svg) | Draft release notes automatically from merged PRs |
-| ![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg) | Automated dependency updates for GitHub Actions |
-| ![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg) | Licensed under Creative Commons Attribution 4.0 |
-| ![GitHub repo size](https://img.shields.io/github/repo-size/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public) | **Total repo size** (includes full Git history) |
-| ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public) | **Current code snapshot** size (no history) |
-
-> **Note:** The “repo size” badge measures the stored Git object database. For the closest “what users download” size, prefer the **code size** badge or provide a release asset size.
 
 ---
 
