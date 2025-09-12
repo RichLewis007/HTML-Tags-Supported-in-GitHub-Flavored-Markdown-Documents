@@ -320,13 +320,6 @@ For example:
 
 ---
 
-## 🤝 How to Contribute
-
-See **[CONTRIBUTING.md](CONTRIBUTING.md)** for guidelines.  
-By contributing, you agree your contributions are licensed under **CC BY 4.0**.
-
----
-
 ## 🔗 References
 
 - **GitHub Docs – Writing on GitHub**: https://docs.github.com/github/writing-on-github  
