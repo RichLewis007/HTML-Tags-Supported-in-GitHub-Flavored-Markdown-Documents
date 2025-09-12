@@ -4,8 +4,6 @@ site_url: https://html-tags-in-markdown.richlewis007.com
 repo_url: https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
 repo_name: RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
 
-docs_dir: .
-
 exclude_docs: |
   SECURITY.md
   CONTRIBUTING.md
