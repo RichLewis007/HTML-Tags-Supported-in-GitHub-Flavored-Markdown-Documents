@@ -1,8 +1,8 @@
-site_name: GitHub Flavored Markdown (GFM) — Allowed HTML Reference
+site_name: HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
 site_description: Complete reference of allowed HTML tags in GitHub Markdown, with examples and best practices.
-site_url: https://your-username.github.io/your-repo/
-repo_url: https://github.com/your-username/your-repo
-repo_name: your-username/your-repo
+site_url: https://html-tags-in-markdown.richlewis007.com
+repo_url: https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
+repo_name: RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
 
 theme:
   name: material
@@ -17,17 +17,16 @@ theme:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/your-username/your-repo
+      link: https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
     - icon: fontawesome/brands/twitter
-      link: https://twitter.com/your-handle
+      link: https://twitter.com/RichLewis007
     - icon: fontawesome/brands/linkedin
-      link: https://linkedin.com/in/your-profile
+      link: https://linkedin.com/in/RichLewis007
   footer:
     license:
       text: "Content licensed under CC BY 4.0"
       link: https://creativecommons.org/licenses/by/4.0/
-    copyright: "© 2025 Your Name or Org"
-
+    copyright: "© 2025 RichLewis007
 nav:
   - Home: docs/index.md
   - Reference: README.md
