@@ -2,21 +2,14 @@
 <b>What Works (with Examples)</b>
 
 ![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)
-![GitHub repo size](https://img.shields.io/github/repo-size/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public)
-![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public)
-![CI](https://github.com/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public/actions/workflows/lint-and-check.yml/badge.svg)
-![Docs](https://github.com/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public/actions/workflows/deploy-pages.yml/badge.svg)
-![Release Drafter](https://github.com/RichLewis007/
-HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents
-Public/actions/workflows/release-drafter.yml/badge.svg)
+
+
+![CI](https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents Public/actions/workflows/lint-and-check.yml/badge.svg)
+
+![Docs](https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents Public/actions/workflows/deploy-pages.yml/badge.svg)
+
+![Release Drafter](https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents Public/actions/workflows/release-drafter.yml/badge.svg)
+
 ![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)
 
 A **definitive reference** for using HTML inside **GitHub Flavored Markdown (GFM) documents on GitHub**.  
