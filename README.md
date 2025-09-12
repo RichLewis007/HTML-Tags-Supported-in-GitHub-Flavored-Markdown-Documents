@@ -2,7 +2,6 @@
 <b>What Works (with Examples)</b>
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/github/docs)
-![GitHub repo size](https://img.shields.io/github/repo-size/github/docs)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 A **definitive reference** for using HTML inside **GitHub Flavored Markdown (GFM) documents on GitHub**.  
