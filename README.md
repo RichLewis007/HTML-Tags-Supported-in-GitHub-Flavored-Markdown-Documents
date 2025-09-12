@@ -26,7 +26,6 @@ Includes **allowed tags**, **examples**, **best practices**, and **references**.
 - [❌ What’s NOT Allowed](#-whats-not-allowed)  
 - [✅ Quick Reference Table](#-quick-reference-table)  
 - [⚠️ Gotchas & Best Practices](#-gotchas--best-practices)  
-- [🤝 How to Contribute](#-how-to-contribute)  
 - [🔗 References](#-references)  
 - [📄 License](#-license)  
 
