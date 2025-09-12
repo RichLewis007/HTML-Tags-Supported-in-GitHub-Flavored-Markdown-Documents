@@ -2,7 +2,7 @@
 <b>What Works (with Examples)</b>
 
 A **definitive reference** for using HTML inside **GitHub Flavored Markdown (GFM) documents on GitHub**.  
-Includes **allowed tags**, **examples**, **best practices**, and **reliable references**.
+Includes **allowed tags**, **examples**, **best practices**, and **references**.
 
 ---
 
