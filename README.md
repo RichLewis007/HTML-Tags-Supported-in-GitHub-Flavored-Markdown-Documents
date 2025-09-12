@@ -1,8 +1,6 @@
 # HTML Tags Supported in GitHub Flavored Markdown (GFM) Documents on GitHub
 <b>What Works (with Examples)</b>
 
-![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)
-
 A **definitive reference** for using HTML inside **GitHub Flavored Markdown (GFM) documents on GitHub**.  
 Includes **allowed tags**, **examples**, **best practices**, and **reliable references**.
 
