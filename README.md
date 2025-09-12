@@ -3,7 +3,6 @@
 
 ![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)
 
-
 ![CI](https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents Public/actions/workflows/lint-and-check.yml/badge.svg)
 
 ![Docs](https://github.com/RichLewis007/HTML-Tags-Supported-in-GitHub-Flavored-Markdown-Documents Public/actions/workflows/deploy-pages.yml/badge.svg)
